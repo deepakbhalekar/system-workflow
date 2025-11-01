@@ -1,0 +1,78 @@
+/* --------------------
+   1. Base & Mobile Reset
+   -------------------- */
+body {
+    margin: 0;
+    font-family: 'Noto Sans Devanagari', Arial, sans-serif; /* Prioritize Devanagari for Hindi */
+    background-color: #f8f8f8; /* Light background for contrast */
+    color: #333;
+    font-size: 16px;
+    -webkit-tap-highlight-color: transparent; /* Improves mobile touch experience */
+}
+
+/* Ensure boxes are easy to read */
+* {
+    box-sizing: border-box;
+}
+
+/* --------------------
+   2. Layout & Typography
+   -------------------- */
+h1, h2, h3 {
+    color: #004d40; /* Dark teal for headings */
+    margin-top: 0;
+}
+
+.app-container {
+    max-width: 600px; /* Constrain width for mobile focus */
+    margin: 0 auto;
+    padding: 20px 15px;
+}
+
+/* --------------------
+   3. Metric Widgets (High-Contrast & Simple)
+   -------------------- */
+.metric-widget {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    overflow: hidden;
+    padding: 15px;
+    transition: transform 0.2s;
+}
+
+.metric-widget:active {
+    transform: scale(0.98); /* Visual feedback on tap */
+}
+
+/* Color Coding Rationale: Simple, high-contrast, easily recognizable meanings */
+.color-good {
+    border-left: 8px solid #388e3c; /* Dark Green */
+    background-color: #e8f5e9; /* Light Green background */
+}
+
+.color-average {
+    border-left: 8px solid #fbc02d; /* Dark Yellow/Amber */
+    background-color: #fffde7; /* Light Yellow background */
+}
+
+.color-poor {
+    border-left: 8px solid #d32f2f; /* Dark Red */
+    background-color: #ffebee; /* Light Red background */
+}
+
+/* Value Display */
+.metric-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    color: #004d40;
+}
+
+.metric-unit {
+    font-size: 0.5em;
+    font-weight: normal;
+    margin-left: 5px;
+}
